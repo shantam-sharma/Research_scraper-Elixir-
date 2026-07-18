@@ -21,3 +21,8 @@ research_scraper-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
+
+data/pdfs/
+*.db-shm
+*.db-wal
+*.db
